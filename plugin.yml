@@ -1,0 +1,6 @@
+name: HardcoreLives
+version: 1.2
+main: me.hardcorelives.HardcoreLives
+api-version: 1.21
+author: Burhan
+description: Hardcore SMP with 3 lives, nametag display, and ban on final death
